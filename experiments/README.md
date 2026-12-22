@@ -6,4 +6,4 @@ A planned experiment is not a result.
 
 | # | Experiment | Mode | Status | Owner | Date |
 | --- | --- | --- | --- | --- | --- |
-| 001 | [First look: Lite mode, read-only](001-first-look-lite.md) | Lite | planned | Ky | — |
+| 001 | [First look: Lite mode, read-only](001-first-look-lite.md) | Lite | running | Ky | 2026-12-22 |

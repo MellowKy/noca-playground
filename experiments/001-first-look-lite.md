@@ -1,14 +1,14 @@
 # 001 — First look: Lite mode, read-only
 
-- **Status:** planned
+- **Status:** running
 - **Owner:** Ky
-- **Date:** not run yet
+- **Date:** started 2026-12-22
 - **Goal (one sentence):** Install NOCA on an Apple silicon Mac, link a
   disposable Ubuntu VM, and drive it manually in Lite mode to see the
   controller payloads.
 - **Mode:** Lite (no model route, no API key)
 - **NOCA release tag:** v0.0.1 (planned pin)
-- **Operator machine/OS:** Apple silicon Mac (record exact model/macOS)
+- **Operator machine/OS:** Apple silicon Mac (arm64), macOS 26.6.2 (build 25G83), 16 GB RAM, 193 GiB free disk
 - **Target:** disposable Multipass Ubuntu 24.04 VM created by NOCA
 
 ## Plan
@@ -26,19 +26,36 @@
 
 ## Exact commands run
 
-_Not run yet. Paste exact commands here during the session._
+```bash
+git clone https://github.com/MellowKy/noca-playground.git
+cd noca-playground
+bash scripts/preflight-macos.sh
+```
 
 ## What actually happened
 
-_Not run yet._
+Preflight ran clean on 2026-12-22 (read-only, nothing installed):
+
+- Present: `brew` (`/opt/homebrew/bin/brew`), `docker` CLI 29.10.1
+  (`/usr/local/bin/docker`)
+- Missing: `colima`, `multipass`, `cosign`, `noca`
+- Docker engine check failed: daemon not running
+  (`failed to connect to the docker API at
+  unix:///Users/kyree/.docker/run/docker.sock`). Expected at this stage —
+  the quickstart path uses Colima as the Linux Docker engine, which is
+  not installed yet.
+
+Next: install only the missing tools (`colima`, `cosign`, `multipass`),
+start Colima, and re-run the engine checks.
 
 ## Evidence
 
-- None captured yet.
+- Preflight output recorded above (2026-12-22). No screenshots yet.
 
 ## What we learned
 
-_Nothing yet — this is a plan, not a result._
+Clone + preflight work as documented. Install list is exactly:
+colima, cosign, multipass (docker CLI and brew already present).
 
 ## Next question
 
