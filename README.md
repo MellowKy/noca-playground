@@ -8,9 +8,15 @@ modifies.
 **Purpose:** learn how it works by playing with it, together. This is a
 curiosity/learning project, not a product and not a client project.
 
-**Status (2026-12-22):** setup documented, nothing installed yet. First
-experiment is planned, not run. Anything in this repo that has not actually
-been run is labeled *planned* — we do not present plans as results.
+**Status (2026-12-22):** NOCA `v0.0.1` is installed on macOS with the
+OpenShell `v0.1.4` gateway ready at `https://127.0.0.1:8080`, disposable VM
+`vm-1797982751697313000` (`192.168.252.3`) running, Native sandbox
+`docs-native` unlinked (kept ready for later Native play), and Lite sandbox
+`docs-lite` linked with session `lite-001` running. First `noca task view`
+and `GET computer /accessibility/roots` are verified in
+`experiments/001-first-look-lite.md`; remaining sends and cleanup are
+**pending**. Anything in this repo that has not actually been run is
+labeled *planned* or *pending* — we do not present plans as results.
 
 ## Start here
 

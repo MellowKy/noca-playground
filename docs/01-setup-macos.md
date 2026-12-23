@@ -2,8 +2,14 @@
 
 Source: NOCA quickstart, read 2026-12-22. If a command here disagrees with
 the current quickstart, the quickstart wins — then fix this file.
-Status: **documented, not yet run by us.** Update this file with what
-actually happens on the first real install.
+Status: **verified on macOS (2026-12-22)** for NOCA `v0.0.1` (OpenShell
+`v0.1.4` gateway ready at `https://127.0.0.1:8080`, disposable VM
+`vm-1797982751697313000` at `192.168.252.3` with controllers on
+8000/8001/8002 ready, `docs-native` probed then unlinked, and `docs-lite`
+created with `--lite` and linked to the VM). Note: Step 6 creates a
+Native sandbox (`docs-native`); Lite mode requires a separate sandbox
+created with `--lite`, and only one sandbox can be linked per VM (see
+[02-lite-mode-playbook.md](02-lite-mode-playbook.md)).
 
 Keep the same Bash terminal open throughout setup.
 
